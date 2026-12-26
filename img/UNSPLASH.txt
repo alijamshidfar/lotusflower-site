@@ -1,0 +1,21 @@
+Unsplash License (fri användning)
+u-hud-1.webp https://unsplash.com/photos/womans-face-with-cleansing-foam-during-facial-treatment-J6Hg_YH2tFk
+u-hud-2.webp https://unsplash.com/photos/a-woman-getting-a-facial-mask-on-her-face-aZliw_XDfUU
+u-hud-3.webp https://unsplash.com/photos/a-person-receiving-a-facial-treatment-RbIcMsh0NSk
+u-hud-4.webp https://unsplash.com/photos/a-woman-with-a-facial-mask-on-laying-on-a-bed-fpMLdA0fHbQ
+u-hud-5.webp https://unsplash.com/photos/a-woman-getting-a-facial-massage-at-a-spa-BJ7i-96glwM
+u-hud-6.webp https://unsplash.com/photos/a-man-laying-down-with-a-towel-on-his-head-kHtklMeIyqw
+u-nag-1.webp https://unsplash.com/photos/hand-with-light-pink-manicured-nails-vtQHwU4F13s
+u-nag-2.webp https://unsplash.com/photos/person-wearing-silver-diamond-ring-0gTyPRZXnho
+u-nag-3.webp https://unsplash.com/photos/a-woman-is-doing-a-manicure-on-a-childs-hand-zRkla85Xe2o
+u-nag-4.webp https://unsplash.com/photos/person-in-black-long-sleeve-shirt-holding-black-textile-n4MHxHD1dKI
+u-nag-5.webp https://unsplash.com/photos/person-wearing-gold-and-silver-round-analog-watch-XldjmYB7JpU
+u-nag-6.webp https://unsplash.com/photos/a-womans-hand-with-a-ring-on-it-IYNTtdBlSpQ
+badge-1.webp https://unsplash.com/photos/person-with-grey-and-black-hair-KBoUUqE97r8
+badge-2.webp = u-hud-5
+badge-3.webp = u-nag-1
+badge-4.webp https://unsplash.com/photos/barber-trimming-beard-in-salon-4k60yfGy7fU
+
+u-mas-1.webp https://stocksnap.io/photo/woman-massage-VH22RVC5UT (CC0, via Openverse/stocksnap)
+u-mas-2.webp https://stocksnap.io/photo/woman-massage-I6JSEMNOBS (CC0, via Openverse/stocksnap)
+u-mas-3.webp https://www.rawpixel.com/image/5904101/free-public-domain-cc0-photo (CC0, via Openverse/rawpixel)
